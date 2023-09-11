@@ -1,0 +1,50 @@
+# Virtual Environment
+
+A Python _virtual environment_ is recommended for using `persair`. A virtual environment allows you to isolate Python packages for different projects, which helps prevent conflicts between packages and ensures a clean environment for each Python project.
+
+The steps to create a virtual environment are largely the same in all operating systems, differing only in some syntax (Windows uses a backslash to separate directories in a terminal `\` while Linux and macOS use a forward slash `/`):
+
+- open a terminal;
+- navigate to (or _create_) a directory to contain the virtual environment;
+- run the python virtual environment creation command;
+- _activate_ the virtual environment;
+- use the `pip` (Preferred Installer Program) command to install `persair` and its dependencies.
+
+### Linux, macOS and Windows
+
+[source, shell]
+----
+# If you don't have a directory yet in which to create the
+# virtual environment, we suggest creating a parent and child
+# folder:
+
+# Go to your home directory
+cd ~
+
+# Make a directory (folder) to hold all your python virtual
+# environments
+mkdir penv
+
+# Enter that directory
+cd penv
+
+# And finally, create an environment for persair, here
+# caller pair:
+python -m venv pair
+----
+
+### _Activate_ the `pair` env
+
+[source, shell]
+----
+# In Linux and macOS:
+
+cd ~/
+source penv/pair/bin/activate
+
+# In Windows:
+cd ~
+penv\pair\Scripts\activate
+----
+
+In both cases, you will notice that your prompt has changed and should indicate `pair`.
