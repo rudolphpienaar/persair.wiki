@@ -14,7 +14,7 @@ and `persair` should now be installed. You can test this typing
 persair --man
 ----
 
-which should print a man(ual) page on the terminal:
+which should print a man(ual) page on the terminal (following is truncated):
 
 [source , shell]
 ----
