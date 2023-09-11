@@ -1,0 +1,85 @@
+# Keys
+
+`persair` needs two _keys_ to be able to speak to the PurpleAIR API. These keys are simply text strings: one is used to _read_ from the API and another is used to _write_ to the API. In most `persair` use cases, only the _read_ key is needed.
+
+## Getting keys
+
+### Use your own
+
+Generating your own keys is easy enough. Simply create a profile in the http://develop.purpleair.com[PurpleAir develop portal], usually linked to a gmail account.
+
+### Or use a project
+
+If you are part of an established project, such as _Project Tanguro_ please contact your project manager for the keys.
+
+## Sample keys
+
+They keys themselves are simply long strings:
+
+[source, shell]
+----
+"ReadKey":      "5510DCF0-D742-11ED-BD21-42010A800007",
+"WriteKey":     "7A1FBDA0-DD68-11ED-BD21-42010A800007"
+----
+
+We recommend you save these keys into a JSON file and keep accessible:
+
+[source, json]
+----
+{
+        "tanguro":      {
+                "ReadKey":      "5510DCF0-D742-11ED-BD21-42010A800007",
+                "WriteKey":     "7A1FBDA0-DD68-11ED-BD21-42010A800007"
+        }
+}
+----
+
+## Using keys with `persair`
+
+There are three ways to use/specifiy the keys for `persair`:
+
+- with a JSON file in the CLI;
+- with `--readKey` and `--writeKey` in the CLI;
+- setting environment variables in your shell
+
+### JSON file
+
+Assuming you have saved the above JSON file as `keys.json`, you can tell `persair` to use these:
+
+[source, shell]
+----
+# Say you saved the file `keys.json` in your Desktop
+
+# Linux or macOS
+persair --keyStore ~/Desktop/keys.json --projectName tanguro ...
+
+# Windows
+persair --keyStore $env:userprofile\Desktop\keys.json --projectName tanguro
+----
+
+### Using keys in CLI
+
+Alternatively you can pass the keys directly in the CLI:
+
+[source, shell]
+----
+# All OSes...
+persair --readKey 5510DCF0-D742-11ED-BD21-42010A800007 --writeKey 7A1FBDA0-DD68-11ED-BD21-42010A800007 ...
+----
+
+### Using environment variables
+
+Using environment variables is probably the most efficient, since these are set _once_ in the shell and then `persair` can simply access them:
+
+[source, shell]
+----
+# In Linux and macOS
+export READKEY=5510DCF0-D742-11ED-BD21-42010A800008 && export WRITEKEY=5510DCF0-D742-11ED-BD21-42010A800008
+
+# In Windows PowerShell
+$env:READKEY=5510DCF0-D742-11ED-BD21-42010A800008
+$env:WRITEKEY=5510DCF0-D742-11ED-BD21-42010A800008
+
+# now just use persair w/o needing to specify keys:
+persair ...
+----
