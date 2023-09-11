@@ -1,0 +1,55 @@
+# Install `persair`
+
+Now you can finally install `persair`. In your terminal with the `pair` environment activated, simply do
+
+[source, shell]
+----
+pip install persair
+----
+
+and `persair` should now be installed. You can test this typing
+
+[source, shell]
+----
+persair --man
+----
+
+which should print a man(ual) page on the terminal:
+
+[source , shell]
+----
+persair --man                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                            
+                                                   _                                                                                                                                                                                                        
+                                                  (_)                                                                                                                                                                                                       
+                         _ __   ___ _ __ ___  __ _ _ _ __                                                                                                                                                                                                   
+                        | '_ \ / _ \ '__/ __|/ _` | | '__|                                                                                                                                                                                                  
+                        | |_) |  __/ |  \__ \ (_| | | |                                                                                                                                                                                                     
+                        | .__/ \___|_|  |___/\__,_|_|_|                                                                                                                                                                                                     
+                        | |                                                                                                                                                                                                                                 
+                        |_|                                                                                                                                                                                                                                 
+                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                            
+    NAME                                                                                                                                                                                                                                                    
+        persair                                                                                                                                                                                                                                             
+                                                                                                                                                                                                                                                            
+    SYNPOSIS                                                                                                                                                                                                                                                
+        persair                                                                                                                                                                                                                                             
+        [--keyStore <key.json>]                                                 \                                                                                                                                                                           
+        [--readKey <readkey>]                                                   \                                                                                                                                                                           
+        [--writeKey <writekey>]                                                 \                                                                                                                                                                           
+        [--sensorDataGet <sensorRef>]                                           \                                                                                                                                                                           
+        [--fieldsList]                                                          \                                                                                                                                                                           
+        [fields <comma,separated,list>]                                         \                                                                                                                                                                           
+        [--asHistory | --asHistoryCSV]                                          \                                                                                                                                                                           
+        [--start_timestamp <%Y-%m-%d>]                                          \                                                                                                                                                                           
+        [--end_timestamp <%Y-%m-%d>]                                            \                                                                                                                                                                           
+        [--sensorRefType sensor_index|sensor_id]                                \                                                                                                                                                                           
+        [--sensorsAddFromFile <filename>]                                       \                                                                                                                                                                           
+        [--sensorAddToGroup <sensorRef>]                                        \                                                                                                                                                                           
+        [--sensorsInGroupList <groupid>]                                        \                                                                                                                                                                           
+        [--usingGroupID <groupid>]                                              \                                                                                                                                                                           
+        [--man]                                                                 \                                                                                                                                                                           
+        [--version] 
+----
